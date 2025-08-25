@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+
+.parent {
+    padding: 10px;
+    border: 4px solid indianred;
+
+    /* flexbox */
+    display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    /* flex-direction: row; */
+    flex-direction: column;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column-reverse; */
+
+    /* justify-content: center; */
+    /* justify-content: space-between; */
+    /* justify-content: space-around; */
+    /* justify-content: space-evenly; */
+}
+
+.parent span {
+    border: 4px solid cadetblue;
+    /* width: 100px; */
+    /* height: 100px; */
+
+    /* shrink */
+    background-color: cadetblue;
+
+    /* don't want to shrink  */
+    /* flex-shrink: 0; */
+
+    /* grow  */
+    /* flex-grow: 1; */
+
+
+}
+
+.parent p {
+    border: 4px solid darkkhaki;
+    margin: 0;
+    /* width: max-content; */
+    /* width: min-content; */
+
+    /* shrink */
+    background-color: darkkhaki;
+}
+
+.parent a {
+    border: 4px solid yellowgreen;
+
+    /* shrink */
+    background-color: yellowgreen;
+}

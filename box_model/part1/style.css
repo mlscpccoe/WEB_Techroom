@@ -1,0 +1,34 @@
+body {
+    height: 600px;
+}
+
+.parent {
+    width: 800px;
+    height: 50%;
+    background-color: crimson;
+}
+
+.one {
+    background-color: aquamarine;
+    width: 50%;
+    /* height: 50%; */
+    /* width: 500px; */
+    /* max-width: 500px; */
+    word-break: break-all;
+}
+.two {
+    /* width: 500px; */
+    max-width: 500px;
+    background-color: blueviolet;
+}
+.three {
+    max-width: 500px;
+    /* height: 100px; */
+    background-color: yellowgreen;
+    /* overflow:hidden; */
+    /* min-height: 100px; */
+}
+.four{
+    background-color: violet;
+    width: 50%;
+}

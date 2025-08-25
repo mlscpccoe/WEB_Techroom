@@ -1,0 +1,47 @@
+div {
+    /* position: relative;
+    background-color: chartreuse;
+    top: 5px;
+    bottom: 5px;
+    left: 5px;
+    right: 5px; */
+    /* inset: 5px; */
+}
+
+ul {
+    /* background-color: brown; */
+    /* position: relative;
+    top: 5px; */
+
+    /* sticky */
+    /* height: 300px; */
+    /* overflow: scroll; */
+}
+
+.css-element {
+    /* background-color: aqua;
+    position: absolute;
+    top: 5px; */
+    /* left: 5px; */
+    /* right: 5px; */
+    /* bottom: 5px; */
+    /* inset: 50px; */
+
+} 
+
+.js-element {
+    /* position: fixed;
+    background-color: darkorange; */
+    /* left: 5px; */
+    /* right: 5px; */
+    /* bottom: 5px; */
+    /* inset: 50px; */
+    /* top: 10px; */
+}
+
+.html-element {
+    /* background-color: darkkhaki;
+    position: sticky; */
+    /* position: relative; */
+    /* top: 50px; */
+}

@@ -1,0 +1,39 @@
+main {
+    height: 400px;
+    width: 600px;
+    /* background-color: darkkhaki; */
+    position: relative;
+}
+.box {
+    width: 300px;
+    height: 150px;
+    background-color: green;
+    /* opacity: 0.5; */
+    
+    /* transform: scale(1.5);
+    transform-origin: 0 0; */
+
+    /* transform: rotate(45deg ); */
+
+    /* transform: translateX(100px); */
+    
+    /* to bring it to center  */
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    box-shadow: 10px 10px 4px rgba(0,0, 0, 0.4);
+
+    /* background-image: url('');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: 10px;
+    background-position-y: 10px; */
+
+    transition: all 200ms;
+} 
+
+.box:hover {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
